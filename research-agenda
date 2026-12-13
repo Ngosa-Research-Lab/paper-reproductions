@@ -1,0 +1,78 @@
+
+# Research Agenda
+
+## Ngosa Research Lab
+
+## 1. Research Direction
+
+Ngosa Research Lab investigates fundamental and applied problems
+in artificial intelligence, with an emphasis on building reliable,
+efficient, and scientifically grounded intelligent systems.
+
+## 2. Core Research Questions
+
+### 2.1 Trustworthy Artificial Intelligence
+
+- Why do neural networks make highly confident but incorrect
+  predictions?
+- How can intelligent systems recognise unfamiliar inputs?
+- How can uncertainty be measured and communicated reliably?
+- How can AI systems remain reliable under distribution shifts?
+
+### 2.2 Efficient Artificial Intelligence
+
+- How can intelligent systems learn effectively from limited data?
+- How can neural networks achieve high performance with reduced
+  computational resources?
+- What trade-offs exist between accuracy, model size, and
+  computational efficiency?
+
+### 2.3 Learning Algorithms
+
+- How do different optimisation methods influence learning?
+- How do neural network architectures affect generalisation?
+- Can existing learning algorithms be improved through alternative
+  mathematical formulations?
+
+### 2.4 Applied Artificial Intelligence
+
+- How can AI address significant scientific and engineering problems?
+- How can intelligent systems operate effectively in
+  resource-constrained environments?
+- How can locally collected data support reliable AI development?
+
+## 3. Research Investigations
+
+| ID | Investigation | Status |
+|---|---|---|
+| NRL-001 | Investigating Overconfidence in Neural Networks | Planned |
+
+## 4. Expected Research Outputs
+
+- Reproducible scientific experiments
+- Algorithm implementations
+- Technical research reports
+- Open-source scientific software
+- Research datasets where permitted
+- Peer-reviewed scientific publications
+- Experimental intelligent systems
+
+## 5. Research Selection Criteria
+
+Research problems will be selected based on:
+
+1. Scientific significance
+2. Practical relevance
+3. Feasibility
+4. Availability of reliable data
+5. Potential for original contribution
+6. Opportunities for reproducible evaluation
+
+## 6. Long-Term Objective
+
+To develop original scientific knowledge and computational
+technologies that contribute to the advancement of artificial
+intelligence and address meaningful real-world challenges.
+
+This research agenda is a living document and will evolve as
+scientific knowledge, research interests, and capabilities develop.
